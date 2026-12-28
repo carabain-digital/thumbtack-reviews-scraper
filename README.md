@@ -7,6 +7,7 @@ The scraping itself is done by [Thumbtack Reviews Scraper](https://apify.com/car
 > **Good to know before you start**
 > - We, Carabain Digital, built and sell that Actor. The code in this repository is free, but **running it costs money on Apify**: $2.60 per 1,000 reviews.
 > - This project is not affiliated with, endorsed by or sponsored by Thumbtack.
+> - The Apify links in this README are referral links: we may earn a commission if you sign up through them.
 
 ## What it does
 

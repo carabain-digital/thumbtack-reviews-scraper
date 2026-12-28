@@ -27,7 +27,7 @@ from apify_client.errors import UnauthorizedError
 
 ACTOR = "carabain-digital/thumbtack-reviews"
 
-# The columns of reviews.csv: the output fields of the Actor.
+# The columns of reviews.csv: the output fields of the Actor, except author.
 FIELDS = [
     "id",
     "rating",
