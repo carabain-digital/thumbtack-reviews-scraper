@@ -2,7 +2,7 @@
 
 A small Python script that keeps one CSV file up to date with the reviews of any list of [Thumbtack](https://www.thumbtack.com) pros. Give it the links; each time you run it, it adds the reviews that are new since the last time.
 
-The scraping itself is done by [Thumbtack Reviews Scraper](https://apify.com/carabain-digital/thumbtack-reviews), an Actor (a hosted scraper) on the Apify platform.
+The scraping itself is done by [Thumbtack Reviews Scraper](https://apify.com/carabain-digital/thumbtack-reviews?fpr=4ijnom), an Actor (a hosted scraper) on the Apify platform.
 
 > **Good to know before you start**
 > - We, Carabain Digital, built and sell that Actor. The code in this repository is free, but **running it costs money on Apify**: $2.60 per 1,000 reviews.
@@ -19,7 +19,7 @@ You could use it to follow your own reviews, report on the reputation of home-se
 
 ## Quick start
 
-You need Python 3.11 or newer and an [Apify account](https://console.apify.com/sign-up). Create an API token in Apify Console under [Settings > API & Integrations](https://console.apify.com/settings/integrations).
+You need Python 3.11 or newer and an [Apify account](https://console.apify.com/sign-up?fpr=4ijnom). Create an API token in Apify Console under [Settings > API & Integrations](https://console.apify.com/settings/integrations).
 
 ```bash
 git clone https://github.com/carabain-digital/thumbtack-reviews-scraper.git
@@ -159,7 +159,7 @@ With `aiAnalysis` on, the Actor also returns `ai_sentiment`, `ai_score`, `ai_top
 
 ## How much does it cost to scrape Thumbtack reviews?
 
-The Actor charges per review it returns: **$2.60 per 1,000 reviews**. See the [Pricing tab](https://apify.com/carabain-digital/thumbtack-reviews/pricing) for current prices.
+The Actor charges per review it returns: **$2.60 per 1,000 reviews**. See the [Pricing tab](https://apify.com/carabain-digital/thumbtack-reviews/pricing?fpr=4ijnom) for current prices.
 
 Example: you follow 20 pros and check them every day.
 
@@ -207,7 +207,7 @@ That depends on where you are and what you do with the data. The Actor collects 
 ## Support
 
 - **The script or this README:** open an [issue in this repository](https://github.com/carabain-digital/thumbtack-reviews-scraper/issues).
-- **The Actor, a failed run or a missing field:** use the [Issues tab on Apify](https://apify.com/carabain-digital/thumbtack-reviews/issues).
+- **The Actor, a failed run or a missing field:** use the [Issues tab on Apify](https://apify.com/carabain-digital/thumbtack-reviews/issues?fpr=4ijnom).
 
 Do you work with an AI coding agent? Our [apify-agent-skills](https://github.com/carabain-digital/apify-agent-skills) repository has a skill for this Actor.
 
