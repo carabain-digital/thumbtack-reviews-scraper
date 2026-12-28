@@ -1,0 +1,8 @@
+# Your token and your collected data do not belong in Git.
+.env
+reviews.csv
+last_checks.json
+*.tmp
+
+.venv/
+__pycache__/

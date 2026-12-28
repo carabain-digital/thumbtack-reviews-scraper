@@ -1,0 +1,35 @@
+[
+  {
+    "id": "example-review-0001",
+    "author": "Example Reviewer A",
+    "rating": 5,
+    "title": null,
+    "text": "Invented example: the shelves were up within an hour and the room was left clean.",
+    "published_at": "2026-01-15T00:00:00+00:00",
+    "reply": "Invented example: thank you, happy to help again!",
+    "replied_at": null,
+    "source_url": "https://www.thumbtack.com/ca/example-city/handyman/example-pro/service/000000000000000000"
+  },
+  {
+    "id": "example-review-0002",
+    "author": "Example Reviewer B",
+    "rating": 3,
+    "title": null,
+    "text": "Invented example: good work, but the appointment started later than agreed.",
+    "published_at": "2026-01-12T00:00:00+00:00",
+    "reply": null,
+    "replied_at": null,
+    "source_url": "https://www.thumbtack.com/ca/example-city/handyman/example-pro/service/000000000000000000"
+  },
+  {
+    "id": "example-review-0003",
+    "author": "Example Reviewer C",
+    "rating": null,
+    "title": null,
+    "text": "Invented example of a review without a star rating.",
+    "published_at": "2026-01-08T00:00:00+00:00",
+    "reply": null,
+    "replied_at": null,
+    "source_url": "https://www.thumbtack.com/ca/example-city/handyman/example-pro/service/000000000000000000"
+  }
+]
