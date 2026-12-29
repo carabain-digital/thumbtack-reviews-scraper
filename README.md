@@ -4,6 +4,8 @@ A small Python script that keeps one CSV file up to date with the reviews of any
 
 The scraping itself is done by [Thumbtack Reviews Scraper](https://apify.com/carabain-digital/thumbtack-reviews?fpr=4ijnom), an Actor (a hosted scraper) on the Apify platform.
 
+New here? The [step-by-step guide](docs/export-thumbtack-reviews-to-csv.md) covers setup, the full script, example output, costs and limits.
+
 > **Good to know before you start**
 > - We, Carabain Digital, built and sell that Actor. The code in this repository is free, but **running it costs money on Apify**: $2.60 per 1,000 reviews.
 > - This project is not affiliated with, endorsed by or sponsored by Thumbtack.
